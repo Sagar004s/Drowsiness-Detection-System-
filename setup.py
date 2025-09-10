@@ -11,8 +11,8 @@ def get_requirements(file_path:str)->List[str]:
 setup(
     name='Drowsiness Detection',
     version='0.0.1',
-    author='Aman Raghav',
-    author_email='amanraghav19722@gmail.com',
+    author='Sagar kumar',
+    author_email='Sagarkashyap954846@gmail.com',
     install_requires=get_requirements('requirements.txt'),
     packages=find_packages()
 )
